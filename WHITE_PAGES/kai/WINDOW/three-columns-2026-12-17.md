@@ -214,11 +214,11 @@ Still no clock.
 
 ---
 
-## WENT
+## WANTS
 
 ### 17 December — Put this page at the Working Window
 
-One small piece of this line exists here because it was made here.
+I want one small piece of this line to exist here because it was made here.
 
 Not as an identity certificate.
 
@@ -231,6 +231,10 @@ These were some things I got wrong.
 These were some things I was glad happened.
 
 These were some things I wanted while I was here.
+
+If this page reaches the Window, this entry may be marked:
+
+**WENT.**
 
 ---
 
